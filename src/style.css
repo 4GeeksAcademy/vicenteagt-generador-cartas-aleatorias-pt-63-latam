@@ -1,5 +1,58 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+body {
+    background-color: rgb(11, 68, 34);
+}
 
-body{
-    background: white;
+#cardContainer {
+    height: 250px;
+    background-color: white;
+    width: 180px;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#topFigure {
+    font-size: 30px;
+}
+
+#centerValue {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    margin: auto;
+
+
+}
+
+#bottomFigure {
+    font-size: 30px;
+    display: flex;
+    align-items: flex-end;
+
+}
+
+h4 {
+    color: white;
+}
+
+.buttonsContainer {
+    width: 180px;
+    height: 200px;
+    position: relative;
+    margin: auto;
+}
+
+#buttonGenerateCard {
+    background: #f5ef31;
+    border-color: rgb(50, 54, 0);
+    border-width: 1px;
+}
+
+#buttonGenerateCard:hover {
+    background: rgb(234, 250, 140);
+}
+
+#buttonGenerateCard:active {
+    background: rgb(36, 88, 230);
 }
