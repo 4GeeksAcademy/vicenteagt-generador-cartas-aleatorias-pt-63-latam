@@ -9,26 +9,36 @@ body {
     margin: auto;
     margin-top: 20px;
     display: flex;
-    justify-content: center;
+    border-radius: 10px 10px 10px 10px;
+    
+ 
 }
 
 #topFigure {
-    font-size: 30px;
+    font-size: 65px;
+     margin-left: 5px;
+      margin-top: -4px;
+      align-self: flex-start;
 }
 
 #centerValue {
-    font-size: 30px;
+    font-size: 65px;
     display: flex;
-    align-items: center;
+    /* align-items: center; */
     margin: auto;
 
 
 }
 
 #bottomFigure {
-    font-size: 30px;
+    font-size: 65px;
+    transform: rotate(180deg);
     display: flex;
     align-items: flex-end;
+    margin-right: 5px;
+    margin-bottom: -4px;
+    align-self: flex-end;
+  
 
 }
 
